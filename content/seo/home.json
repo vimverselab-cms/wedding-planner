@@ -1,0 +1,84 @@
+{
+  "title": "Sonar Rekha Wedding Studio — Wedding Planning & Vendors in Bangladesh",
+  "description": "Plan your wedding week in Bangladesh with one calm brief: compare venues, photographers, decorators, caterers, attire, makeup and music by area, style and budget band, then send one WhatsApp inquiry.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1769500810743-5e5dd4fd5848?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Sonar Rekha Wedding Studio — A day, remembered.",
+    "description": "Plan your wedding week in Bangladesh with one calm brief: compare venues, photographers, decorators, caterers, attire, makeup and music by area, style and budget band, then send one WhatsApp inquiry.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Sonar Rekha Wedding Studio — A day, remembered.",
+    "description": "Plan your wedding week in Bangladesh with one calm brief: compare venues, photographers, decorators, caterers, attire, makeup and music by area, style and budget band, then send one WhatsApp inquiry."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Sonar Rekha Wedding Studio",
+    "description": "Wedding planning and vendor matching for couples in Bangladesh, from paan-chini to bou-bhat.",
+    "telephone": "+8801712000004",
+    "email": "hello@sonarrekha.example",
+    "priceRange": "৳৳",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 11, Block F, Banani",
+      "addressLocality": "Dhaka",
+      "postalCode": "1213",
+      "addressCountry": "BD"
+    },
+    "openingHours": [
+      "Sa-Th 11:00-19:00"
+    ],
+    "areaServed": [
+      "Dhaka",
+      "Chattogram",
+      "Sylhet",
+      "Cox's Bazar"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Planning packages",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Event-day coordination"
+          },
+          "price": "35000",
+          "priceCurrency": "BDT"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Partial planning"
+          },
+          "price": "75000",
+          "priceCurrency": "BDT"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full planning"
+          },
+          "price": "180000",
+          "priceCurrency": "BDT"
+        }
+      ]
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F7F2EA\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

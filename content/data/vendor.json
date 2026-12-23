@@ -1,0 +1,84 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Find vendors",
+    "href": "/vendors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Ask about this vendor",
+    "href": "/inquiry",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Sample profile.",
+  "text2": "This vendor, its prices and its photos are example content for this theme. Nothing here is a verified listing, an endorsement or a confirmed date.",
+  "text3": "Sample work photos · open any image for the full gallery (arrow keys to move, Esc to close)",
+  "text4": "I",
+  "text5": "At a glance",
+  "text6": "II",
+  "text7": "Package & budget band",
+  "text8": "III",
+  "text9": "What is included",
+  "text10": "Usually included",
+  "text11": "Usually not included",
+  "text12": "IV",
+  "text13": "Questions to ask them",
+  "text14": "Good vendors are glad to answer these in writing. Copy them into your chat or bring them to the first meeting.",
+  "text15": "Copy questions",
+  "text16": "Interested?",
+  "text17": "Send this vendor to a planner with your brief. We ask them about your date and come back with what they say; nothing is held or booked until the vendor confirms in writing.",
+  "link4": {
+    "text": "Ask about this vendor",
+    "href": "/inquiry",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Copy profile link",
+  "text19": "We show no ratings, reviews or calendars. Ask the vendor for complete past work and references.",
+  "text20": "You might also",
+  "text21": "shortlist",
+  "link5": {
+    "text": "Ask about this vendor",
+    "href": "/inquiry",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/sprig.svg",
+    "alt": "",
+    "title": null,
+    "width": 72,
+    "height": 72,
+    "loading": "lazy"
+  },
+  "text22": "Profile not found",
+  "text23": "This vendor is",
+  "text24": "not on our list",
+  "text25": "The link may be old, mistyped or for a profile that was removed. Browse the directory or pick a category below.",
+  "link6": {
+    "text": "Browse all vendors",
+    "href": "/vendors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Send a brief instead",
+    "href": "/inquiry",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

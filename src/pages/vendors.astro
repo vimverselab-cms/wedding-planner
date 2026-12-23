@@ -1,0 +1,118 @@
+---
+// Migrated from vendors.html. Texts, links and images live in content/data/vendors.json.
+import data from '../../content/data/vendors.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/vendors.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"vendors"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='wp.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#1B1719':'#F7F2EA');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap pb-10 pt-8">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.8fr)] lg:items-end">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "eyebrow" })}>{cms.text('text2')}</p>
+          <h1 class="h-display h-display-sm mt-5"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <em {...cms.field('text4', 'text')}>{cms.text('text4')}</em>.</h1>
+        </div>
+        <div>
+          <p {...cms.field('text5', 'text', { class: "lede" })}>{cms.text('text5')}</p>
+          <p class="notice mt-4"><i data-lucide="info" class="h-4 w-4 shrink-0" aria-hidden="true"></i><span><span {...cms.field('text6', 'text')}>{cms.text('text6')}</span> <b {...cms.field('text7', 'text')}>{cms.text('text7')}</b><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap dir-grid">
+      <div class="dir-side">
+        <button type="button" class="btn btn-ghost filter-toggle lg:hidden" id="filter-toggle" aria-expanded="false" aria-controls="filters"><i data-lucide="sliders-horizontal" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span><span class="count-pill" id="filter-count" hidden>0</span></button>
+        <form class="filters paper" id="filters" aria-label="Vendor filters" novalidate>
+          <div class="field">
+            <label for="f-q" {...cms.field('text10', 'text', { class: "filter-label" })}>{cms.text('text10')}</label>
+            <div class="search-input">
+              <i data-lucide="search" class="ico h-4 w-4" aria-hidden="true"></i>
+              <input id="f-q" class="input" type="search" placeholder="Name, dish, fabric, style…" autocomplete="off" maxlength="60" />
+            </div>
+          </div>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text11', 'text', { class: "filter-label" })}>{cms.text('text11')}</legend>
+            <div class="chips" id="f-cats"></div>
+          </fieldset>
+          <div class="field">
+            <label for="f-area" {...cms.field('text12', 'text', { class: "filter-label" })}>{cms.text('text12')}</label>
+            <div class="select-wrap">
+              <select id="f-area" class="input"></select>
+              <i data-lucide="chevron-down" class="chev h-4 w-4" aria-hidden="true"></i>
+            </div>
+          </div>
+          <fieldset class="filter-group">
+            <legend class="filter-label"><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span> <span {...cms.field('text14', 'text', { class: "legend-note" })}>{cms.text('text14')}</span></legend>
+            <div class="chips" id="f-styles"></div>
+          </fieldset>
+          <fieldset class="filter-group">
+            <legend {...cms.field('text15', 'text', { class: "filter-label" })}>{cms.text('text15')}</legend>
+            <div class="band-list" id="f-bands"></div>
+            <p {...cms.field('text16', 'text', { class: "small-note mt-2" })}>{cms.text('text16')}</p>
+          </fieldset>
+          <button type="button" id="f-reset-side" {...cms.field('text17', 'text', { class: "btn btn-quiet w-full" })}>{cms.text('text17')}</button>
+        </form>
+      </div>
+
+      <div class="min-w-0">
+        <div class="results-bar">
+          <p class="results-count" id="result-count" role="status" aria-live="polite">Showing all vendors</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="f-sort" {...cms.field('text18', 'text', { class: "sr-only" })}>{cms.text('text18')}</label>
+            <div class="select-wrap select-sm">
+              <select id="f-sort" class="input"></select>
+              <i data-lucide="chevron-down" class="chev h-4 w-4" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+        <div class="active-chips" id="active-chips" aria-label="Active filters" hidden></div>
+
+        <div class="vendor-grid" id="vendor-list"></div>
+
+        <div class="empty-state paper" id="empty-state" hidden>
+          <img aria-hidden="true" {...cms.field('image1', 'image', { class: "empty-sprig" })} />
+          <h2 {...cms.field('text19', 'text', { class: "h-card" })}>{cms.text('text19')}</h2>
+          <p class="text-soft" id="empty-hint">Try removing a filter.</p>
+          <div class="mt-5 flex flex-wrap justify-center gap-3">
+            <button type="button" id="f-reset-empty" {...cms.field('text20', 'text', { class: "btn btn-primary" })}>{cms.text('text20')}</button>
+            <a {...cms.field('link2', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="shortlist-bar" id="shortlist-bar" hidden>
+    <div class="wrap flex items-center justify-between gap-3">
+      <p class="min-w-0 text-sm"><i data-lucide="heart" class="mr-1 inline h-4 w-4 align-[-3px]" aria-hidden="true"></i><b id="sb-count">0</b> <span id="sb-label">vendors saved</span></p>
+      <a {...cms.field('link3', 'link', { class: "btn btn-gold btn-sm" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/studio.js"></script>
+<script is:inline src="/assets/js/vendors.js"></script>
+
+</BaseLayout>

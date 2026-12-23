@@ -1,0 +1,16 @@
+{
+  "name": "Sonar Rekha Wedding Studio",
+  "tagline": "A day, remembered.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Sonar Rekha Wedding Studio",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@sonarrekha.example",
+  "phone": "01712-000004",
+  "address": "House 27, Road 11, Block F, Banani, Dhaka 1213",
+  "social": []
+}

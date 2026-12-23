@@ -1,0 +1,35 @@
+{
+  "title": "Vendor Profile — Sample Work, Package & Questions to Ask | Sonar Rekha",
+  "description": "Category, areas served, style, sample work gallery, starting price and budget band, what is included and the questions to ask before you book this wedding vendor.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1769500810743-5e5dd4fd5848?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Vendor Profile — Sample Work, Package & Questions to Ask | Sonar Rekha",
+    "description": "Category, areas served, style, sample work gallery, starting price and budget band, what is included and the questions to ask before you book this wedding vendor.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Vendor Profile — Sample Work, Package & Questions to Ask | Sonar Rekha",
+    "description": "Category, areas served, style, sample work gallery, starting price and budget band, what is included and the questions to ask before you book this wedding vendor."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Wedding vendor profile (sample)",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Sonar Rekha Wedding Studio"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F7F2EA\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Find vendors",
+  "text2": "Vendor directory",
+  "text3": "Find the people",
+  "text4": "for your week",
+  "text5": "Filter by category, the area a vendor serves, their style and the budget band they usually work within. Save the ones you like; your shortlist travels with your brief.",
+  "text6": "All profiles are",
+  "text7": "sample data",
+  "text8": ". Starting prices are illustrative, and we show no ratings, reviews or live availability.",
+  "text9": "Filters",
+  "text10": "Search",
+  "text11": "Category",
+  "text12": "Serves this area",
+  "text13": "Style",
+  "text14": "any of",
+  "text15": "Your total budget",
+  "text16": "Shows vendors whose starting band fits within the budget you choose.",
+  "text17": "Reset filters",
+  "text18": "Sort vendors",
+  "image1": {
+    "src": "/assets/img/sprig.svg",
+    "alt": "",
+    "title": null,
+    "width": 56,
+    "height": 56,
+    "loading": "lazy"
+  },
+  "text19": "No vendor matches every filter",
+  "text20": "Clear all filters",
+  "link2": {
+    "text": "Ask a planner to suggest someone",
+    "href": "/inquiry",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Review & send brief",
+    "href": "/inquiry#shortlist",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

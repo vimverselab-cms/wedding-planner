@@ -1,0 +1,222 @@
+---
+// Migrated from index.html. Texts, links and images live in content/data/home.json.
+import data from '../../content/data/home.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/home.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"index"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='wp.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#1B1719':'#F7F2EA');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media">
+      <img fetchpriority="high" onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image1', 'image')} />
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-panel paper" data-reveal>
+        <p {...cms.field('text1', 'text', { class: "eyebrow" })}>{cms.text('text1')}</p>
+        <h1 class="h-display mt-5" id="hero-title"><span {...cms.field('text2', 'text')}>{cms.text('text2')}</span> <em {...cms.field('text3', 'text')}>{cms.text('text3')}</em>.</h1>
+        <p {...cms.field('text4', 'text', { class: "lede mt-5" })}>{cms.text('text4')}</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a {...cms.field('link1', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link1.text')}</span> <i data-lucide="arrow-right" class="arrow-move h-4 w-4" aria-hidden="true"></i></a>
+          <a {...cms.field('link2', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+        </div>
+        <div class="gold-rule mt-8" aria-hidden="true"><span></span></div>
+        <form class="brief-start" id="brief-start" aria-label="Start your brief" novalidate>
+          <p {...cms.field('text5', 'text', { class: "brief-start-title" })}>{cms.text('text5')}</p>
+          <div class="brief-fields">
+            <div class="mini-field">
+              <label for="bs-date" {...cms.field('text6', 'text')}>{cms.text('text6')}</label>
+              <input id="bs-date" type="date" class="mini-input" />
+            </div>
+            <div class="mini-field">
+              <label for="bs-area" {...cms.field('text7', 'text')}>{cms.text('text7')}</label>
+              <select id="bs-area" class="mini-input"></select>
+            </div>
+            <div class="mini-field">
+              <label for="bs-guests" {...cms.field('text8', 'text')}>{cms.text('text8')}</label>
+              <select id="bs-guests" class="mini-input"></select>
+            </div>
+            <button type="submit" class="btn btn-gold brief-go"><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span> <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></button>
+          </div>
+          <p {...cms.field('text10', 'text', { class: "small-note mt-3" })}>{cms.text('text10')}</p>
+        </form>
+      </div>
+      <p class="hero-credit"><i data-lucide="camera" class="h-3.5 w-3.5" aria-hidden="true"></i><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <ul class="facts" aria-label="What to expect">
+      <li class="fact"><span class="fact-ico"><i data-lucide="layout-grid" class="h-4 w-4" aria-hidden="true"></i></span><div><b><span data-count="categories">7</span> <span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></b><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></div></li>
+      <li class="fact"><span class="fact-ico"><i data-lucide="heart" class="h-4 w-4" aria-hidden="true"></i></span><div><b {...cms.field('text14', 'text')}>{cms.text('text14')}</b><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></div></li>
+      <li class="fact"><span class="fact-ico"><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i></span><div><b {...cms.field('text16', 'text')}>{cms.text('text16')}</b><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span></div></li>
+      <li class="fact"><span class="fact-ico"><i data-lucide="shield-check" class="h-4 w-4" aria-hidden="true"></i></span><div><b {...cms.field('text18', 'text')}>{cms.text('text18')}</b><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span></div></li>
+    </ul>
+  </div>
+
+  
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-index"><img aria-hidden="true" {...cms.field('image2', 'image', { class: "sprig" })} /><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span></p>
+          <h2 class="h-section mt-4" id="services-title" data-reveal><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> <em {...cms.field('text22', 'text')}>{cms.text('text22')}</em>.</h2>
+        </div>
+        <p data-reveal {...cms.field('text23', 'text', { class: "lede" })}>{cms.text('text23')}</p>
+      </div>
+      <div class="service-grid" id="services-list"></div>
+
+      <div class="milestones paper" data-reveal>
+        <div class="milestones-head">
+          <p {...cms.field('text24', 'text', { class: "eyebrow" })}>{cms.text('text24')}</p>
+          <p {...cms.field('text25', 'text', { class: "small-note" })}>{cms.text('text25')}</p>
+        </div>
+        <ol class="milestone-row">
+          <li class="milestone"><span {...cms.field('text26', 'text', { class: "milestone-num" })}>{cms.text('text26')}</span><h3 {...cms.field('text27', 'text')}>{cms.text('text27')}</h3><p {...cms.field('text28', 'text')}>{cms.text('text28')}</p></li>
+          <li class="milestone"><span {...cms.field('text29', 'text', { class: "milestone-num" })}>{cms.text('text29')}</span><h3 {...cms.field('text30', 'text')}>{cms.text('text30')}</h3><p {...cms.field('text31', 'text')}>{cms.text('text31')}</p></li>
+          <li class="milestone"><span {...cms.field('text32', 'text', { class: "milestone-num" })}>{cms.text('text32')}</span><h3 {...cms.field('text33', 'text')}>{cms.text('text33')}</h3><p {...cms.field('text34', 'text')}>{cms.text('text34')}</p></li>
+          <li class="milestone"><span {...cms.field('text35', 'text', { class: "milestone-num" })}>{cms.text('text35')}</span><h3 {...cms.field('text36', 'text')}>{cms.text('text36')}</h3><p {...cms.field('text37', 'text')}>{cms.text('text37')}</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section section-tint" id="categories" aria-labelledby="categories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-index"><img aria-hidden="true" {...cms.field('image3', 'image', { class: "sprig" })} /><span {...cms.field('text38', 'text')}>{cms.text('text38')}</span></p>
+          <h2 class="h-section mt-4" id="categories-title" data-reveal><span {...cms.field('text39', 'text')}>{cms.text('text39')}</span> <em {...cms.field('text40', 'text')}>{cms.text('text40')}</em> <span {...cms.field('text41', 'text')}>{cms.text('text41')}</span></h2>
+        </div>
+        <p data-reveal {...cms.field('text42', 'text', { class: "lede" })}>{cms.text('text42')}</p>
+      </div>
+      <div class="cat-grid" id="category-list"></div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-index"><img aria-hidden="true" {...cms.field('image4', 'image', { class: "sprig" })} /><span {...cms.field('text43', 'text')}>{cms.text('text43')}</span></p>
+          <h2 class="h-section mt-4" id="featured-title" data-reveal><span {...cms.field('text44', 'text')}>{cms.text('text44')}</span> <em {...cms.field('text45', 'text')}>{cms.text('text45')}</em>.</h2>
+        </div>
+        <div>
+          <p data-reveal {...cms.field('text46', 'text', { class: "lede" })}>{cms.text('text46')}</p>
+          <p class="notice mt-4"><i data-lucide="info" class="h-4 w-4 shrink-0" aria-hidden="true"></i><span><span {...cms.field('text47', 'text')}>{cms.text('text47')}</span> <b {...cms.field('text48', 'text')}>{cms.text('text48')}</b> <span {...cms.field('text49', 'text')}>{cms.text('text49')}</span></span></p>
+        </div>
+      </div>
+      <div class="featured-grid" id="featured-list"></div>
+    </div>
+  </section>
+
+  
+  <section class="section section-plum" id="packages" aria-labelledby="packages-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-index section-index-light"><img aria-hidden="true" {...cms.field('image5', 'image', { class: "sprig" })} /><span {...cms.field('text50', 'text')}>{cms.text('text50')}</span></p>
+          <h2 class="h-section mt-4" id="packages-title" data-reveal><span {...cms.field('text51', 'text')}>{cms.text('text51')}</span> <em {...cms.field('text52', 'text')}>{cms.text('text52')}</em>.</h2>
+        </div>
+        <p data-reveal {...cms.field('text53', 'text', { class: "lede lede-light" })}>{cms.text('text53')}</p>
+      </div>
+      <div class="package-grid" id="package-list"></div>
+      <p class="package-note" id="package-note"></p>
+    </div>
+  </section>
+
+  
+  <section class="section" id="planning" aria-labelledby="planning-title">
+    <div class="wrap timeline-wrap">
+      <div class="timeline-intro">
+        <p class="section-index"><img aria-hidden="true" {...cms.field('image6', 'image', { class: "sprig" })} /><span {...cms.field('text54', 'text')}>{cms.text('text54')}</span></p>
+        <h2 class="h-section mt-4" id="planning-title" data-reveal><span {...cms.field('text55', 'text')}>{cms.text('text55')}</span> <em {...cms.field('text56', 'text')}>{cms.text('text56')}</em>.</h2>
+        <p data-reveal {...cms.field('text57', 'text', { class: "lede mt-5" })}>{cms.text('text57')}</p>
+        <figure class="timeline-photo">
+          <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image7', 'image')} />
+        </figure>
+        <a {...cms.field('link3', 'link', { class: "btn btn-primary mt-6" })}><span data-cms-text>{cms.text('link3.text')}</span> <i data-lucide="arrow-right" class="arrow-move h-4 w-4" aria-hidden="true"></i></a>
+      </div>
+      <ol class="timeline" id="timeline-list"></ol>
+    </div>
+  </section>
+
+  
+  <section class="section section-tint" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-index"><img aria-hidden="true" {...cms.field('image8', 'image', { class: "sprig" })} /><span {...cms.field('text58', 'text')}>{cms.text('text58')}</span></p>
+          <h2 class="h-section mt-4" id="stories-title" data-reveal><span {...cms.field('text59', 'text')}>{cms.text('text59')}</span> <em {...cms.field('text60', 'text')}>{cms.text('text60')}</em>.</h2>
+        </div>
+        <p data-reveal {...cms.field('text61', 'text', { class: "lede" })}>{cms.text('text61')}</p>
+      </div>
+      <div class="story-grid" id="story-list"></div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-wrap">
+      <div>
+        <p class="section-index"><img aria-hidden="true" {...cms.field('image9', 'image', { class: "sprig" })} /><span {...cms.field('text62', 'text')}>{cms.text('text62')}</span></p>
+        <h2 class="h-section mt-4" id="faq-title" data-reveal><span {...cms.field('text63', 'text')}>{cms.text('text63')}</span> <em {...cms.field('text64', 'text')}>{cms.text('text64')}</em>.</h2>
+        <p data-reveal {...cms.field('text65', 'text', { class: "lede mt-5" })}>{cms.text('text65')}</p>
+        <a {...cms.field('link4', 'link', { class: "link-arrow mt-6" })}><span data-cms-text>{cms.text('link4.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  
+  <section class="section-tight" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card paper">
+        <div class="contact-media">
+          <img onerror="this.onerror=null;this.src='/assets/img/fallback.svg'" {...cms.field('image10', 'image')} />
+        </div>
+        <div class="contact-body">
+          <p {...cms.field('text66', 'text', { class: "eyebrow" })}>{cms.text('text66')}</p>
+          <h2 class="h-section mt-4" id="contact-title"><span {...cms.field('text67', 'text')}>{cms.text('text67')}</span> <em {...cms.field('text68', 'text')}>{cms.text('text68')}</em>.</h2>
+          <p {...cms.field('text69', 'text', { class: "lede mt-4" })}>{cms.text('text69')}</p>
+          <dl class="contact-list mt-6">
+            <div><dt><i data-lucide="map-pin" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text70', 'text')}>{cms.text('text70')}</span></dt><dd id="c-address"></dd></div>
+            <div><dt><i data-lucide="clock-4" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text71', 'text')}>{cms.text('text71')}</span></dt><dd id="c-hours"></dd></div>
+            <div><dt><i data-lucide="phone" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text72', 'text')}>{cms.text('text72')}</span></dt><dd><a id="c-phone" href="tel:+8801712000004">01712-000004</a></dd></div>
+            <div><dt><i data-lucide="mail" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text73', 'text')}>{cms.text('text73')}</span></dt><dd><a id="c-email" href="mailto:hello@sonarrekha.example">hello@sonarrekha.example</a></dd></div>
+          </dl>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a {...cms.field('link5', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+            <a id="c-wa" {...cms.field('link6', 'link', { class: "btn btn-wa" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link6.text')}</span></a>
+            <a id="c-map" {...cms.field('link7', 'link', { class: "btn btn-ghost" })}><i data-lucide="map" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link7.text')}</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/studio.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+</BaseLayout>

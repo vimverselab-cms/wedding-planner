@@ -1,0 +1,153 @@
+---
+// Migrated from vendor.html. Texts, links and images live in content/data/vendor.json.
+import data from '../../content/data/vendor.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/vendor.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"vendor"},"styles":["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='wp.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#1B1719':'#F7F2EA');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <div id="vendor-page">
+    <section class="page-head">
+      <div class="wrap pb-10 pt-8">
+        <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a href="/vendors" id="crumb-cat">Category</a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" id="crumb-name">Vendor</span></nav>
+        <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+          <div class="min-w-0">
+            <div class="tag-row" id="v-tags"></div>
+            <h1 class="h-display h-display-sm mt-5" id="v-name">Vendor</h1>
+            <p class="lede mt-4" id="v-intro"></p>
+            <p class="mt-3 flex items-start gap-2 text-sm text-soft"><i data-lucide="map-pin" class="mt-1 h-4 w-4 shrink-0" aria-hidden="true"></i><span id="v-areas"></span></p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button type="button" class="btn btn-ghost save-wide" id="v-save" data-on="Saved to shortlist" data-off="Add to shortlist"><i data-lucide="heart" class="h-4 w-4" aria-hidden="true"></i><span data-shortlist-label>Add to shortlist</span></button>
+            <a id="ask-top" {...cms.field('link3', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link3.text')}</span> <i data-lucide="arrow-right" class="arrow-move h-4 w-4" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <p class="notice notice-sample mt-6"><i data-lucide="badge-info" class="h-4 w-4 shrink-0" aria-hidden="true"></i><span><b {...cms.field('text1', 'text')}>{cms.text('text1')}</b> <span {...cms.field('text2', 'text')}>{cms.text('text2')}</span></span></p>
+        <div class="gallery mt-6" id="gallery"></div>
+        <p {...cms.field('text3', 'text', { class: "small-note mt-3" })}>{cms.text('text3')}</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap detail-grid">
+        <div class="min-w-0">
+          <div class="detail-block">
+            <div class="block-title"><span {...cms.field('text4', 'text', { class: "block-num" })}>{cms.text('text4')}</span><h2 {...cms.field('text5', 'text')}>{cms.text('text5')}</h2></div>
+            <dl class="glance" id="v-glance"></dl>
+          </div>
+
+          <div class="detail-block">
+            <div class="block-title"><span {...cms.field('text6', 'text', { class: "block-num" })}>{cms.text('text6')}</span><h2 {...cms.field('text7', 'text')}>{cms.text('text7')}</h2></div>
+            <div class="package-card paper">
+              <p class="text-soft" id="v-package"></p>
+              <div class="package-card-row">
+                <p class="v-price v-price-lg" id="v-price"></p>
+                <div class="band-meter" id="v-band"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <div class="block-title"><span {...cms.field('text8', 'text', { class: "block-num" })}>{cms.text('text8')}</span><h2 {...cms.field('text9', 'text')}>{cms.text('text9')}</h2></div>
+            <div class="inc-grid">
+              <div>
+                <p {...cms.field('text10', 'text', { class: "package-label" })}>{cms.text('text10')}</p>
+                <ul class="inc-list inc-list-dark" id="v-includes"></ul>
+              </div>
+              <div>
+                <p {...cms.field('text11', 'text', { class: "package-label" })}>{cms.text('text11')}</p>
+                <ul class="inc-list inc-list-no inc-list-dark" id="v-excludes"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <div class="block-title"><span {...cms.field('text12', 'text', { class: "block-num" })}>{cms.text('text12')}</span><h2 {...cms.field('text13', 'text')}>{cms.text('text13')}</h2></div>
+            <p {...cms.field('text14', 'text', { class: "text-soft" })}>{cms.text('text14')}</p>
+            <ol class="question-list mt-5" id="v-questions"></ol>
+            <button type="button" class="btn btn-quiet btn-sm mt-5" id="copy-questions"><i data-lucide="copy" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></button>
+          </div>
+        </div>
+
+        <aside class="aside-sticky">
+          <div class="paper aside-card">
+            <p {...cms.field('text16', 'text', { class: "eyebrow eyebrow-plain" })}>{cms.text('text16')}</p>
+            <p {...cms.field('text17', 'text', { class: "mt-3 text-sm text-soft" })}>{cms.text('text17')}</p>
+            <div class="mt-5 grid gap-2">
+              <a id="ask-side" {...cms.field('link4', 'link', { class: "btn btn-primary w-full" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+              <button type="button" class="btn btn-ghost w-full" id="v-save-side" data-on="Saved to shortlist" data-off="Add to shortlist"><i data-lucide="heart" class="h-4 w-4" aria-hidden="true"></i><span data-shortlist-label>Add to shortlist</span></button>
+              <button type="button" class="btn btn-quiet w-full" id="copy-link"><i data-lucide="link" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></button>
+            </div>
+          </div>
+          <div class="notice"><i data-lucide="info" class="h-4 w-4 shrink-0" aria-hidden="true"></i><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight rule-top" aria-labelledby="similar-title">
+      <div class="wrap">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <h2 class="h-section h-section-sm" id="similar-title"><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span> <em {...cms.field('text21', 'text')}>{cms.text('text21')}</em></h2>
+          <a href="/vendors" class="link-arrow" id="similar-all">All vendors <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+        </div>
+        <div class="vendor-grid vendor-grid-3 mt-8" id="similar-list"></div>
+      </div>
+    </section>
+
+    <div class="mobile-cta">
+      <button type="button" class="btn btn-ghost" id="v-save-mobile" data-on="Saved" data-off="Save"><i data-lucide="heart" class="h-4 w-4" aria-hidden="true"></i><span data-shortlist-label>Save</span></button>
+      <a id="ask-mobile" {...cms.field('link5', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+    </div>
+  </div>
+
+  <section class="wrap" id="vendor-notfound" hidden>
+    <div class="notfound">
+      <img aria-hidden="true" {...cms.field('image1', 'image', { class: "empty-sprig" })} />
+      <p {...cms.field('text22', 'text', { class: "eyebrow" })}>{cms.text('text22')}</p>
+      <h1 class="h-section"><span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <em {...cms.field('text24', 'text')}>{cms.text('text24')}</em>.</h1>
+      <p {...cms.field('text25', 'text', { class: "lede" })}>{cms.text('text25')}</p>
+      <ul class="notfound-list" id="notfound-list"></ul>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a {...cms.field('link6', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link6.text')}</span> <i data-lucide="arrow-right" class="arrow-move h-4 w-4" aria-hidden="true"></i></a>
+        <a {...cms.field('link7', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Sample work gallery" hidden aria-hidden="true">
+    <div class="lightbox-top">
+      <p class="lightbox-count" id="lb-count">1 / 4</p>
+      <button type="button" class="icon-btn icon-btn-dark" data-close="lightbox" data-autofocus aria-label="Close gallery"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="icon-btn icon-btn-dark lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous photo"><i data-lucide="arrow-left" class="h-5 w-5" aria-hidden="true"></i></button>
+      <img id="lb-img" src="/assets/img/fallback.svg" alt="" width="1600" height="1067" />
+      <button type="button" class="icon-btn icon-btn-dark lightbox-nav lightbox-next" id="lb-next" aria-label="Next photo"><i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+    </div>
+    <p class="lightbox-caption" id="lb-caption" aria-live="polite"></p>
+    <div class="lightbox-thumbs" id="lb-thumbs"></div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/studio.js"></script>
+<script is:inline src="/assets/js/vendor.js"></script>
+
+</BaseLayout>

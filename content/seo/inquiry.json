@@ -1,0 +1,36 @@
+{
+  "title": "Build Your Wedding Brief & Shortlist — Send One Inquiry | Sonar Rekha",
+  "description": "Share your names, date or flexible window, city, events, guests, budget band, style and shortlisted vendors. We prepare one WhatsApp inquiry with a reference number. Inquiry only: no booking or payment.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1769500810743-5e5dd4fd5848?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build Your Wedding Brief & Shortlist — Send One Inquiry | Sonar Rekha",
+    "description": "Share your names, date or flexible window, city, events, guests, budget band, style and shortlisted vendors. We prepare one WhatsApp inquiry with a reference number. Inquiry only: no booking or payment.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Build Your Wedding Brief & Shortlist — Send One Inquiry | Sonar Rekha",
+    "description": "Share your names, date or flexible window, city, events, guests, budget band, style and shortlisted vendors. We prepare one WhatsApp inquiry with a reference number. Inquiry only: no booking or payment."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Wedding planning inquiry",
+    "about": {
+      "@type": "ProfessionalService",
+      "name": "Sonar Rekha Wedding Studio",
+      "telephone": "+8801712000004"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F7F2EA\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}
